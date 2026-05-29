@@ -7,7 +7,6 @@
 
 body {
   background-color: hsl(47, 88%, 63%);
-
 }
 
 .card {
@@ -20,7 +19,7 @@ body {
   border-radius: 20px;
   background-color: white;
   border: 1px solid black;
-  box-shadow: 7px 7px;
+  box-shadow: 5px 5px;
 
   /* content */
   display: flex;
@@ -31,6 +30,15 @@ body {
   font-family: 'Figtree';
   font-weight: 500;
   font-size: 14px;
+
+  /* hover */
+  &:hover {
+    box-shadow: 10px 10px;
+    transform: scale(1.02);
+    transition: all .5s ease;
+  }
+
+  transition: all .5s ease;
 
 
   /* clear default margins */
@@ -51,6 +59,15 @@ body {
     border-radius: 5px;
     background-color: hsl(47, 88%, 63%);
     font-weight: 800;
+
+    &:hover {
+      background-color: hsl(47, 88%, 75%);
+      color: hsl(0, 0%, 7%);
+      text-decoration: underline;
+      transition: all .5s ease;
+    }
+
+    transition: all .5s ease;
   }
 
   .date {
@@ -60,6 +77,11 @@ body {
   .title {
     font-size: 25px;
     font-weight: 800;
+
+    &:hover {
+      color: hsl(47, 88%, 63%);
+      text-decoration: underline;
+    }
   }
 
   .description {
@@ -68,10 +90,24 @@ body {
   }
 
   .user-tag {
+    width: fit-content;
+    padding: 10px;
+    border-radius: 5px;
+
+    /*contents*/
     display: flex;
     flex-direction: row;
     align-items: center;
     column-gap: 10px;
+
+    /* hover */
+    &:hover {
+      background-color: hsl(0, 0%, 90%);
+      text-decoration: underline;
+      transition: all 0.5s ease;
+    }
+
+    transition: all 0.5s ease;
 
     .profile-picture {
       width: 30px;
