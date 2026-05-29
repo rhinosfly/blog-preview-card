@@ -5,7 +5,19 @@
   font-style: normal;
 }
 
+/* to center vertically */
+html,
 body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  /* center div */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* visuals */
   background-color: hsl(47, 88%, 63%);
 }
 
@@ -13,7 +25,6 @@ body {
   /* layout */
   width: 320px;
   padding: 15px;
-  margin: auto;
 
   /* appearance */
   border-radius: 20px;
